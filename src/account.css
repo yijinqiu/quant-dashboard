@@ -1,0 +1,47 @@
+.account-page { min-height: 100svh; display: flex; flex-direction: column; background: #f9fafb; }
+.account-header { min-height: 76px; padding: 20px 40px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #e6e9ed; color: #59636e; }
+.account-secure { margin-left: auto; display: flex; align-items: center; gap: 7px; color: #497766; font-size: 12px; }
+.login-main { width: min(100% - 40px, 360px); margin: auto; padding: 64px 0 56px; }
+.login-symbol { width: 56px; height: 56px; background: #e8edf4; color: #465d7a; border-radius: 8px; display: grid; place-items: center; margin-bottom: 24px; }
+.login-main h1 { font-size: 28px; margin-bottom: 32px; }
+.login-form { display: grid; }
+.login-form label { font-size: 13px; font-weight: 500; margin: 0 0 9px; }
+.login-input { height: 52px; display: flex; align-items: center; background: white; border: 1px solid #ccd3dd; border-radius: 6px; padding-left: 15px; color: #7b8593; margin-bottom: 22px; }
+.login-input:focus-within { border-color: #4164c8; box-shadow: 0 0 0 3px #4164c815; }
+.login-input input { border: none; background: transparent; box-shadow: none; height: 100%; padding: 10px 12px; font-size: 16px; flex: 1; width: 100%; }
+.login-input input:focus { box-shadow: none; }
+.login-input button { width: 48px; height: 48px; border: none; background: transparent; display: grid; place-items: center; flex-shrink: 0; }
+.login-message { min-height: 28px; font-size: 12px; color: #b33f4a; margin-top: -8px; overflow-wrap: anywhere; }
+.login-submit { min-height: 50px; border: 0; border-radius: 6px; background: #344e99; color: white; font-size: 15px; display: flex; gap: 12px; align-items: center; justify-content: center; }
+.login-submit:hover { background: #2a407e; }
+.login-footer { display: flex; align-items: center; justify-content: center; gap: 7px; color: #7a858d; font-size: 12px; margin-top: 27px; }
+.account-footer { padding: 20px 40px max(20px, env(safe-area-inset-bottom)); display: flex; justify-content: space-between; border-top: 1px solid #e6e9ed; color: #87919b; font-size: 10px; }
+.account-loading { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px; text-align: center; gap: 18px; }
+.account-loading h1 { font-size: 20px; }
+.sync-indicator { color: #376d58; min-width: 86px; font-size: 11px; }
+.account-sync-error { background: #fff7e9; color: #886022; padding: 12px 20px; display: flex; align-items: center; gap: 10px; }
+.account-sync-error span { flex: 1; overflow-wrap: anywhere; }
+.sync-warning { color: #99641c; }
+.account-overlay { position: fixed; inset: 0; z-index: 150; background: #17213288; display: flex; align-items: center; justify-content: center; padding: 20px; overflow: auto; }
+.data-choice { width: min(100%, 500px); max-height: calc(100svh - 40px); overflow: auto; background: #fff; border-radius: 8px; padding: 28px; }
+.data-choice h2 { font-size: 18px; margin: 16px 0; }
+.data-choice p { color: #67717d; }
+.data-choice dl { display: grid; grid-template-columns: 50px 1fr; gap: 8px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.data-choice dd { margin: 0; }
+.data-choice-actions { display: flex; flex-direction: column; gap: 10px; }
+.data-choice-actions button { min-height: 44px; white-space: normal; }
+.account-settings { display: grid; gap: 10px; padding-bottom: 20px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+.account-settings .actions { flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .account-header { min-height: 64px; padding: max(20px, env(safe-area-inset-top)) 22px 20px; }
+  .login-main { padding: 42px 0; width: min(100% - 48px, 360px); }
+  .login-main h1 { font-size: 25px; }
+  .account-footer { padding-left: 24px; padding-right: 24px; }
+  .sidebar { height: 100svh; padding-bottom: env(safe-area-inset-bottom); overflow-y: auto; }
+  .sidebar-bottom > button, .sidebar nav button { min-height: 44px; }
+  .modal input, .modal select, .modal textarea { font-size: 16px; }
+  .account-topbar .date { display: none; }
+  .account-topbar .sync-indicator { min-height: 40px; }
+  .data-choice { padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
